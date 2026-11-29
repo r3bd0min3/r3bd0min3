@@ -6,7 +6,7 @@
  ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ 
 <Img src="https://i.postimg.cc/nLSZpV2k/image.png">
 
-BEFORE you waste time, i'm a <em>mentally ill person. just DNI. just avoid me if it's not for you.
+KMFDM is a Drug Against War ! !! !! !
 
 REB/Tyoma ; Dockie ; Norsk-Latino ; <strong>18yo</strong> ; READ SITES BYI!
    
